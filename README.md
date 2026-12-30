@@ -18,13 +18,13 @@ _Last updated: 2026-12-30_
 | 03 | FP&A dashboard | Power BI | Budget vs. actuals and variance analysis | ⏳ Planned |
 | 04 | Company valuation case (DCF + multiples) | Excel / Python | What is the intrinsic value of a listed company? | ⏳ Planned |
 
-**Project 01 in one line:** orders delivered late receive much lower review scores than on-time orders, and delays concentrate in specific regions. Figures, method and recommendations are in the [project README](./01-sql-ecommerce).
+**Project 01 in one line:** late orders score **2.27 / 5** on average versus **4.29 / 5** for on-time orders, and scores bottom out once a delay passes 5 days. Figures, method and recommendations are in the [project README](./01-sql-ecommerce).
 
 ---
 
 ## Skills
 
-- **SQL (DuckDB):** multi-table joins, aggregations, `CASE WHEN`, `HAVING`, date arithmetic, medians
+- **SQL (DuckDB):** multi-table joins, CTEs, window functions, conditional aggregation, `HAVING`, date arithmetic, medians
 - **Python:** data loading and automation scripts; pandas analysis coming in project 02
 - **BI & reporting:** Power BI, Excel
 - **Domain:** financial controlling, FP&A, valuation
@@ -51,7 +51,7 @@ Each project folder has its own README covering the problem, data, method, findi
 Datasets come from [Kaggle](https://www.kaggle.com/) and are **not stored in this repo**. Each project README includes download instructions (via `kagglehub`).
 
 ```bash
-pip install kagglehub duckdb
+pip install kagglehub duckdb pandas
 ```
 
 > Credentials such as `kaggle.json` are never committed to this repository.
