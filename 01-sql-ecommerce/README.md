@@ -36,7 +36,7 @@ Analysis of more than 96,000 delivered orders from Olist, a Brazilian e-commerce
 
 ### 1. Sales grew fast in 2017, then levelled off
 - Monthly orders rose from **750** (2017-01) to a peak of **7,289** (2017-11), with revenue of R$988K that month. The timing is consistent with Black Friday, although the data alone cannot confirm it.
-- Orders from January to August were **2.4 times higher** in 2018 than in 2017 (52,783 vs. 21,998).
+- Orders from January to August grew **2.4-fold** between 2017 and 2018 (21,998 to 52,783).
 - Within 2018, volume stayed flat at roughly 6,100-7,100 orders per month.
 - Average order value stayed between R$124 and R$149, so growth came from **more orders, not larger ones**.
 
@@ -129,3 +129,9 @@ The raw data and the `.duckdb` file are not included in the repository.
 ├── run_all.py         # runs every query in sql/
 └── sql/               # one query per business question
 ```
+
+---
+
+## Author
+
+**Danny Barragán** · Madrid, Spain · [LinkedIn](https://www.linkedin.com/in/danny-barragan/) · dannybarragan14@gmail.com
